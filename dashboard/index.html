@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZENITH RADAR — value if launched x 12-month token odds</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="hero"></header>
+<section id="strip"></section>
+<section id="controls">
+  <input id="q" type="search" placeholder="Search protocol">
+  <select id="cat"></select>
+  <select id="verdict">
+    <option value="">All verdicts</option><option>FARM</option>
+    <option>WATCH</option><option>SKIP</option>
+  </select>
+  <label><input id="watchOnly" type="checkbox"> Watchlist only</label>
+  <span id="shown"></span>
+</section>
+<main>
+  <table id="board">
+    <thead><tr>
+      <th data-k="0">Rank</th><th data-k="2">Protocol</th><th data-k="3">Category</th>
+      <th data-k="6">TVL</th><th data-k="7">7d</th>
+      <th data-k="11">Value if launched</th><th data-k="12">12m odds</th>
+      <th data-k="13">Expected value</th><th data-k="17">Net $/h</th><th>Verdict</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <aside id="detail"></aside>
+</main>
+<section id="proof"></section>
+<footer id="method"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
